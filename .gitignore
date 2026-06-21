@@ -1,0 +1,4 @@
+__pycache__/ 
+*.pyc 
+original_dfa.png 
+minimized_dfa.png 
